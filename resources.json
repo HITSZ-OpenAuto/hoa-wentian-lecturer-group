@@ -13,10 +13,10 @@
   "netdisk": false,
   "policy": {
     "mirroredMaxSize": 104857600,
-    "mirroredCount": 55,
+    "mirroredCount": 70,
     "externalCount": 0,
-    "mirroredSize": 446267164,
+    "mirroredSize": 519383334,
     "externalSize": 0,
-    "syncedAt": 1796713873
+    "syncedAt": 1796796312
   }
 }
