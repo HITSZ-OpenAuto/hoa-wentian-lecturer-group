@@ -46,8 +46,8 @@
   },
   "resources.json": {
     "size": 1100,
-    "time": 1797555069,
-    "hash": "a8fa768bd32bbcc2036c5ab8f7bfddb9507a5928"
+    "time": 1797641122,
+    "hash": "be264da63e9793dbe932f86fe5b86fd27b8b4c96"
   },
   "scripts/sync-and-push.sh": {
     "size": 1049,
